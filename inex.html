@@ -1,0 +1,268 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>From Thobani to Nenyasha ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="hero">
+
+        <p class="from">A SPECIAL DELIVERY</p>
+
+        <h2>FROM THOBANI</h2>
+
+        <div class="heart">❤️</div>
+
+        <h1>HEY NENYASHA!!!</h1>
+
+        <p class="hero-text">
+            Soooo... I made something for you.
+            Don't ask too many questions. Just open it! 😂
+        </p>
+
+        <button onclick="openMessage()">
+            OPEN YOUR MESSAGE 💌
+        </button>
+
+    </header>
+
+
+    <main id="main-content" class="hidden">
+
+        <section class="welcome">
+
+            <p class="label">OFFICIAL ANNOUNCEMENT</p>
+
+            <h2>Madam Nenyasha! 😂</h2>
+
+            <p>
+                I hope you're having a lovely day.
+                I have a few things I'd like you to know.
+            </p>
+
+        </section>
+
+
+        <section class="letter">
+
+            <h2>A LITTLE SOMETHING FROM ME ❤️</h2>
+
+            <p>
+                Nenyasha, honestly, I don't even know
+                where to begin. 😂
+            </p>
+
+            <p>
+                One thing I know is that I'm genuinely
+                looking forward to the day we finally
+                get to meet in person.
+            </p>
+
+            <p>
+                We've never actually met face to face,
+                but that makes the thought of finally
+                seeing you even more exciting.
+            </p>
+
+            <p>
+                I can't wait for that moment when
+                we finally get to meet, talk, laugh
+                and create memories together.
+            </p>
+
+            <p>
+                Until then, just know that someone
+                is looking forward to seeing you.
+            </p>
+
+            <h3>YES, THAT SOMEONE IS THOBANI. 😂❤️</h3>
+
+        </section>
+
+
+        <section class="waiting">
+
+            <p class="label">IMPORTANT PUBLIC ANNOUNCEMENT</p>
+
+            <h2>THE WAITING DEPARTMENT 😂</h2>
+
+            <div class="big-text">
+                I'M WAITING FOR YOU!!!
+            </div>
+
+            <p>
+                Nenyasha, whenever you come back,
+                just know that I'm looking forward
+                to finally meeting you.
+            </p>
+
+            <p>
+                No pressure though. Just get there safely.
+                The meeting can wait; your safe journey
+                comes first!
+            </p>
+
+        </section>
+
+
+        <section class="journey">
+
+            <div class="bus">🚌</div>
+
+            <h2>SAFE JOURNEY HOME!</h2>
+
+            <p>
+                If you're travelling right now,
+                I hope the journey goes smoothly.
+            </p>
+
+            <p>
+                May you arrive safely, and may
+                your day end beautifully.
+            </p>
+
+            <h3>WE'LL MEET SOON! ❤️</h3>
+
+        </section>
+
+
+        <section class="appreciation">
+
+            <h2>ONE LAST THING...</h2>
+
+            <p>
+                I just wanted to remind you that
+                you're appreciated.
+            </p>
+
+            <p>
+                Keep being yourself, keep smiling,
+                and keep doing your thing.
+            </p>
+
+            <p>
+                I'm looking forward to the memories
+                we still have to make.
+            </p>
+
+            <h2>UNTIL WE FINALLY MEET, NENYASHA! ❤️</h2>
+
+            <p class="signature">
+                From your friend,<br>
+                <strong>THOBANI.</strong>
+            </p>
+
+        </section>
+
+
+        <!-- REPLY SECTION -->
+
+        <section class="reply">
+
+            <p class="label">YOUR TURN!</p>
+
+            <h2>WAIT WAIT... 😂</h2>
+
+            <p>
+                You can't just read everything
+                and leave without saying something!
+            </p>
+
+            <form onsubmit="sendReply(event)">
+
+                <label for="name">Your name</label>
+
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Enter your name"
+                    required
+                >
+
+                <label for="message">Your response</label>
+
+                <textarea
+                    id="message"
+                    placeholder="Tell me what you think..."
+                    rows="5"
+                    required
+                ></textarea>
+
+                <button type="submit">
+                    SEND MY RESPONSE 💌
+                </button>
+
+            </form>
+
+            <p class="email-note">
+                Your reply will be prepared as an email
+                addressed to Thobani.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+
+        <p>MADE WITH APPRECIATION ❤️</p>
+
+        <p>FROM THOBANI TO NENYASHA</p>
+
+        <p>© 2026</p>
+
+    </footer>
+
+
+    <script>
+
+        function openMessage() {
+
+            const content = document.getElementById("main-content");
+
+            content.classList.remove("hidden");
+
+            content.scrollIntoView({
+                behavior: "smooth"
+            });
+
+        }
+
+
+        function sendReply(event) {
+
+            event.preventDefault();
+
+            const name = document.getElementById("name").value;
+
+            const message = document.getElementById("message").value;
+
+            const subject = "A reply from Nenyasha!";
+
+            const body =
+                "Hello Thobani!\n\n" +
+                "From: " + name + "\n\n" +
+                "My response:\n" + message;
+
+            const email =
+                "mailto:moyothobani30@gmail.com" +
+                "?subject=" + encodeURIComponent(subject) +
+                "&body=" + encodeURIComponent(body);
+
+            window.location.href = email;
+
+        }
+
+    </script>
+
+</body>
+</html>
